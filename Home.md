@@ -80,5 +80,6 @@ The project has been tested on the following operating systems:
 	* ubuntu
 		* Version: 16.04 LTS
 		* Processor: AMD A6-7310 APU with AMD Radeon R4 Graphics × 4
+                * cPanel version: v88.0.14
 ```
 
